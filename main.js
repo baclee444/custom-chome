@@ -48,7 +48,7 @@ const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
  * @param {number} totalInstances Tổng số luồng
  * @returns {Promise<object>} Cấu hình đã tạo
  */
-async function generateRandomProfileConfig(
+export async function generateRandomProfileConfig(
   profileId,
   instanceIndex,
   totalInstances
@@ -190,7 +190,7 @@ async function runInstance(profileId, instanceIndex, totalInstances) {
 }
 
 const main = async () => {
-  const instanceIds = ["A", "B"];
+  const instanceIds = ["A"];
   const totalInstances = instanceIds.length;
 
   console.log(
